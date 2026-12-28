@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="hi-Latn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lecture se Shorts | Teachers ke liye clipping service</title>
+<meta name="description" content="Apne Hinglish lecture ka link bhejo, captions wale ready Shorts aur Reels wapas lo. Pehli 3 clips free.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root { --board: #1d3a2f; --deep: #142a22; --chalk: #eef2e8; --dust: #b4c6b9; --mark: #ffe07f; --wood: #8a5a34; --line: #3b5a4c; }
+* { box-sizing: border-box; margin: 0; }
+html { scroll-behavior: smooth; }
+body { background: var(--board); color: var(--chalk); font: 18px/1.6 Mukta, system-ui, sans-serif; }
+.in { max-width: 1080px; margin: 0 auto; padding-inline: 22px; }
+a { color: var(--mark); }
+:focus-visible { outline: 3px solid var(--mark); outline-offset: 3px; }
+header { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding-block: 20px; }
+header b { font-size: 20px; font-weight: 800; }
+.hero { display: grid; grid-template-columns: 1fr 310px; gap: 56px; align-items: center; padding-block: 36px 76px; }
+h1 { font-size: clamp(40px, 6.4vw, 72px); line-height: 1.12; font-weight: 800; letter-spacing: -.01em; }
+h1 span { transition: color .12s; } h1 span.now { color: var(--mark); }
+.lead { font-size: 21px; color: var(--dust); margin: 20px 0 28px; max-width: 32em; }
+.btn { display: inline-block; background: var(--mark); color: #26210c; font: 800 18px/1.2 Mukta, system-ui, sans-serif; padding: 15px 24px; border: 0; border-radius: 8px; text-decoration: none; cursor: pointer; }
+.btn:disabled { opacity: .5; cursor: default; }
+.btn:hover:enabled, a.btn:hover { background: #fff0b8; }
+.under { margin-top: 12px; color: var(--dust); font-size: 16px; }
+video { width: 100%; display: block; aspect-ratio: 9/16; border-radius: 12px; border: 5px solid var(--wood); background: #000; }
+figcaption { font-size: 15px; color: var(--dust); margin-top: 8px; }
+section { padding-block: 72px; } section.dark { background: var(--deep); }
+h2 { font-size: clamp(28px, 3.6vw, 38px); line-height: 1.2; font-weight: 800; margin-bottom: 28px; max-width: 20em; }
+h3 { font-size: 21px; font-weight: 800; line-height: 1.3; }
+.steps { list-style: none; padding: 0; counter-reset: s; display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; }
+.steps li { counter-increment: s; border-top: 2px solid var(--line); padding-top: 16px; color: var(--dust); }
+.steps h3 { color: var(--chalk); } .steps h3::before { content: counter(s) ". "; color: var(--mark); }
+.gets { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center; }
+.gets img { width: 100%; height: auto; border: 5px solid var(--wood); border-radius: 8px; display: block; }
+.gets ul { padding-left: 20px; } .gets li { margin-bottom: 10px; } .gets li::marker { color: var(--mark); }
+.free { max-width: 36em; }
+.price { font-size: 56px; font-weight: 800; line-height: 1.2; margin: 6px 0 10px; }
+details { border-bottom: 1px solid var(--line); padding: 16px 0; max-width: 760px; } summary { font-weight: 600; font-size: 20px; cursor: pointer; } details p { color: var(--dust); margin-top: 8px; }
+form { display: grid; gap: 16px; max-width: 560px; } label { display: grid; gap: 5px; font-weight: 600; }
+input[type=text], input[type=url] { font: inherit; color: var(--chalk); background: var(--board); border: 2px solid var(--line); border-radius: 8px; padding: 12px 14px; width: 100%; }
+.check { display: flex; gap: 12px; align-items: flex-start; font-weight: 400; } .check input { width: 20px; height: 20px; margin-top: 5px; accent-color: var(--mark); flex: none; }
+form .btn { justify-self: start; } #note { color: var(--mark); min-height: 1.6em; }
+footer { padding-block: 28px; color: var(--dust); font-size: 15px; border-top: 1px solid var(--line); }
+@media (max-width: 800px) { .hero, .gets, .steps { grid-template-columns: 1fr; } .hero { gap: 36px; padding-top: 12px; } .hero figure { max-width: 290px; } section { padding-block: 52px; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } h1 span { transition: none; } }
+</style>
+</head>
+<body>
+<header class="in"><b>Lecture se Shorts</b><a href="#start">3 free clips lo</a></header>
+
+<main>
+<div class="in hero">
+  <div>
+    <h1 id="title">Aap padhao. Shorts hum bana denge.</h1>
+    <p class="lead">Apne lecture ka link bhejo. Best hisse kaat kar, Hinglish captions laga kar, post karne layak clips wapas milenge.</p>
+    <a class="btn" href="#start">Pehli 3 clips free lo</a>
+    <p class="under">Koi phone call nahi. Sab kaam chat par.</p>
+  </div>
+  <figure>
+    <video controls playsinline preload="none" poster="demo.jpg" src="demo.mp4"></video>
+    <figcaption>Demo clip. Lecture aur awaaz computer se bane hain.</figcaption>
+  </figure>
+</div>
+
+<section class="dark"><div class="in">
+  <h2>Kaam teen step mein ho jaata hai</h2>
+  <ol class="steps">
+    <li><h3>Link bhejo</h3>YouTube ya Drive ka link, aapke apne lecture ka.</li>
+    <li><h3>Clips dekho</h3>Hum best hisse chunte hain aur har caption haath se check karte hain.</li>
+    <li><h3>Post karo</h3>Jo pasand aaye use post karo. Kuch badalna ho to ek baar free badlenge.</li>
+  </ol>
+</div></section>
+
+<section><div class="in gets">
+  <img src="lecture.jpg" alt="Blackboard par Physics ka lecture: Force, F = m x a" width="960" height="540" loading="lazy">
+  <div>
+    <h2>Blackboard poora dikhta hai, sides nahi kat-ti</h2>
+    <ul>
+      <li>Hindi aur English mile hue captions, bola ja raha word yellow</li>
+      <li>Shuru ke 3 second ke liye hook line</li>
+      <li>Aapke channel ka naam har clip par</li>
+      <li>Title, post caption aur hashtags likhe hue</li>
+      <li>Shorts, Reels aur WhatsApp Status ke size mein</li>
+    </ul>
+  </div>
+</div></section>
+
+<section class="dark"><div class="in">
+  <h2>Abhi ye service free hai</h2>
+  <p class="price">₹0</p>
+  <p class="free">Har hafte aapke ek lecture se 3 clips. Card ya advance kuch nahi. Badle mein bas itna batana ki clips kaisi lagi. Aage kabhi price rakhenge to pehle batayenge, aur aapki haan ke bina kuch charge nahi hoga.</p>
+</div></section>
+
+<section><div class="in">
+  <h2>Teachers ke sawaal</h2>
+  <details><summary>Kya views badhne ki guarantee hai?</summary><p>Nahi. Views topic, padhane ke style aur platform par depend karte hain. Hum aapka editing ka time bachate hain.</p></details>
+  <details><summary>Free kyun hai?</summary><p>Service nayi hai. Abhi hum teachers se seekh rahe hain ki kaunsi clips unke kaam aati hain.</p></details>
+  <details><summary>Mere lecture ka kya hota hai?</summary><p>Usse sirf aapki clips banti hain. Aapki permission ke bina hum use kahin post nahi karte.</p></details>
+  <details><summary>Kisi aur ke video se clips bana doge?</summary><p>Nahi. Sirf aapke apne video, ya jinki aapke paas permission ho.</p></details>
+</div></section>
+
+<section class="dark" id="start"><div class="in">
+  <h2>Lecture ka link bhejo, 3 clips free lo</h2>
+  <form id="form">
+    <label>Aapka naam<input type="text" name="name" required autocomplete="name"></label>
+    <label>Lecture ka link<input type="url" name="link" required placeholder="https://youtu.be/..."></label>
+    <label class="check"><input type="checkbox" required><span>Ye video mera hai, ya mere paas ise edit karwane ki permission hai.</span></label>
+    <button class="btn">WhatsApp par bhejo</button>
+    <p id="note" role="status"></p>
+  </form>
+</div></section>
+</main>
+<footer><div class="in">Lecture se Shorts</div></footer>
+
+<script>
+// Country code ke saath, sirf digits. Example: 91XXXXXXXXXX
+const WHATSAPP = "";
+
+if (!WHATSAPP) {
+  document.querySelector("#form .btn").disabled = true;
+  document.getElementById("note").textContent = "WhatsApp number jald aa raha hai. Thodi der baad dekho.";
+}
+document.getElementById("form").onsubmit = e => {
+  e.preventDefault();
+  const f = new FormData(e.target);
+  const text = encodeURIComponent(`Namaste, main ${f.get("name")}. Mujhe 3 free clips chahiye.\nMera lecture: ${f.get("link")}`);
+  document.getElementById("note").textContent = "WhatsApp khul raha hai. Bas Send dabana hai.";
+  location.href = `https://wa.me/${WHATSAPP}?text=${text}`;
+};
+
+// Headline works like the captions: one word at a time turns yellow.
+const title = document.getElementById("title");
+const words = title.textContent.split(" ").map(w => Object.assign(document.createElement("span"), { textContent: w }));
+title.replaceChildren(...words.flatMap(w => [w, " "]));
+let i = 0;
+const mark = () => words.forEach((w, n) => w.classList.toggle("now", n === i));
+if (matchMedia("(prefers-reduced-motion: reduce)").matches) { i = 2; mark(); }
+else { mark(); const t = setInterval(() => { if (i === words.length - 1) { i = 2; clearInterval(t); } else i++; mark(); }, 420); }
+</script>
+</body>
+</html>
